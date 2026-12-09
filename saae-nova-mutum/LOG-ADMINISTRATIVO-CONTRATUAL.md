@@ -23,6 +23,21 @@ Este log **não** deve conter: textos de posts, roteiros, prompts de arte, ou de
 
 ---
 
+## 09/12/2026 — ChatGPT — Relatório de novembro aprovado por Pri e publicado no repositório do Portal
+
+- Pri aprovou a versão V3 e autorizou sua publicação no Portal do SAAE. Criado `relatorio-novembro-2026/index.html` e adicionado acesso “Novembro 2026” ao `saae-nova-mutum/index.html`, preservando os relatórios anteriores.
+- Produção própria consolidada: **5 Reels**, **8 Stories** conforme indicador oficial da Meta para 01–30/11, e **3 versões horizontais para TV** (Consumo alto, Conta em atraso e Vazamento na rua). Pri esclareceu que o vídeo da APAE é de terceiros; não integra a contagem de Reels próprios. A colaboração da Câmara também fica fora dessa contagem.
+- Conferência de impressos: nenhum novo material de novembro localizado no Trello ou acervo consultado. Folder ReCiclo, adesivo dos caminhões e certificado já pertencem ao fechamento de outubro; não duplicados.
+- Visitas: Pri confirmou **1 visita em novembro**, devido às férias do Ezaque. A segunda será remanejada para dezembro conforme demanda e agenda do SAAE; se não realizada, permanece pendente para compensação no mês seguinte, com compromisso mantido até execução e registro. Sem data específica confirmada e sem presumir recesso como fato.
+- Instagram: 10.457 visualizações (8.795 orgânicas e 1.662 de anúncios), alcance arredondado 3,6 mil e 291 interações. Facebook: 12.832 visualizações (694 orgânicas e 12.138 de anúncios), 8.493 visualizadores e 51 interações.
+- Exportação de anúncios 01–30/11: R$ 188,22, 12.715 impressões e 599 cliques no link. Compostagem: R$ 45,00 e 1.424 ThruPlays; APAE: R$ 143,22 e 1.073 visitas à página. Campanha da APAE mantida nos resultados da conta, com autoria do vídeo identificada como de terceiros.
+- Revisões aprovadas: contexto de desempenho focado em investimento, finalidade das campanhas e resultados reais; sem inventar bloqueio/algoritmo/eleições. Removida a expressão “proposta para validação” do título do box; texto não presume quitação de saldo ou aval já concedido pela direção.
+- PDF contínuo V3 gerado e revisado localmente: `outputs/relatorio-saae-novembro-2026-aprovacao-v3.pdf`. Publicação solicitada nesta etapa corresponde ao HTML do Portal; nenhum novo envio ao Trello/cliente.
+- Link previsto: https://hubstudiobr.github.io/links/saae-nova-mutum/relatorio-novembro-2026/index.html
+- Permanecem para acompanhamento: validação da composição extraordinária pela direção, tratamento do estático previsto para compensação em novembro no relatório de outubro e realização da visita remanejada. Aprovação da Pri não é registrada como aprovação do cliente.
+
+---
+
 ## 10/11/2026 — ChatGPT — Relatório de outubro publicado para validação
 
 - Publicado `relatorio-outubro-2026/index.html` e incluído acesso no Portal do Cliente, a pedido de Pri.
