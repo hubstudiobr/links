@@ -17,6 +17,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 16 de dezembro de 2026 — ChatGPT
+
+### Comunicado de fim de ano — horário de atendimento
+
+**Demanda:** Comunicar os horários de encerramento informados por Ezaque.
+
+**Entrega:** Story de 1080 × 1920 com logomarca fornecida e elementos do comunicado de referência. Atendimento até 13h de 21 a 23/12 e de 28 a 30/12, e até 11h em 24/12 e 31/12.
+
+**Status:** Arte finalizada para avaliação de Pri. Publicação pendente.
+
+---
+
 
 ## 23 de outubro de 2026 (atualização 6) — ChatGPT
 
