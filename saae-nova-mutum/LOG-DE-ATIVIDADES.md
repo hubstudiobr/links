@@ -17,6 +17,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 21 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Chafariz — alerta de segurança
+
+**Demanda:** Publicar o Reel de orientação sobre o chafariz durante as férias.
+
+**Entrega e status:** V3 publicado no Instagram e no Facebook do SAAE Nova Mutum às 16h10, horário local, com a legenda fornecida pela Pri. Publicação conferida no Meta Business Suite. Sem impulsionamento.
+
+---
+
 ## 16 de dezembro de 2026 — ChatGPT
 
 ### Comunicado de fim de ano — horário de atendimento
