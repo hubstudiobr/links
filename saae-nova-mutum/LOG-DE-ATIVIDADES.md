@@ -23,7 +23,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Demanda:** Publicar o Reel de orientação sobre o chafariz durante as férias.
 
-**Entrega e status:** V3 publicado no Instagram e no Facebook do SAAE Nova Mutum às 16h10, horário local, com a legenda fornecida pela Pri. Publicação conferida no Meta Business Suite. Sem impulsionamento.
+**Entrega e status:** V3 publicado no Instagram e no Facebook do SAAE Nova Mutum às 16h10, horário local, com a legenda fornecida pela Pri. Publicação conferida no Meta Business Suite.
+
+**Impulsionamento:** Reel enviado para análise no Meta em 21/12, para visualizações no Instagram e no Facebook do SAAE Nova Mutum, com término configurado para 31/12. Veiculação ainda não confirmada.
 
 ---
 
