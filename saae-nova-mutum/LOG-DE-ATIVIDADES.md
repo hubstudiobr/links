@@ -19,6 +19,14 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 22 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Coleta orgânica — roteiro explicativo sobre o novo calendário
+
+**Demanda:** Apoiar Pri no roteiro solicitado por Ezaque, sobre a mudança prevista para 04/01/2027, a partir do comunicado interno de 18/12.
+
+**Direção:** Vídeo de utilidade pública com apresentação gravada e calendário animado, explicando o fim da coleta orgânica aos sábados e a alternância semanal das rotas (segunda/quarta/sexta e terça/quinta), sem afirmar qual sequência se aplica a cada bairro antes da validação operacional.
+
+**Status:** Primeira versão proposta para revisão de Pri. Roteiro, calendário por bairro, ordem de início das rotas, gravação e eventual publicação dependem de validação; não enviado ao cliente nem publicado.
+
 ### Lista de presentes do SAAE — aprovação
 
 **Demanda:** Enviar o vídeo `LISTA DE PRESENTES - APROVAÇÃO.mp4` com sugestão de legenda ao grupo Marketing SAAE.
