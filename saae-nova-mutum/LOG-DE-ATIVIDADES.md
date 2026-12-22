@@ -17,6 +17,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 22 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Lista de presentes do SAAE — aprovação
+
+**Demanda:** Enviar o vídeo `LISTA DE PRESENTES - APROVAÇÃO.mp4` com sugestão de legenda ao grupo Marketing SAAE.
+
+**Decisão:** Envio programado para 22/12, às 08h (Cuiabá), exclusivamente para aprovação do cliente. Legenda proposta com foco em atitudes cotidianas de cuidado com água e resíduos no Natal.
+
+**Status:** Arquivo localizado e envio agendado; aprovação, envio efetivo e publicação ainda pendentes.
+
+---
+
 ## 21 de dezembro de 2026 — ChatGPT (Gabs)
 
 ### Chafariz — alerta de segurança
