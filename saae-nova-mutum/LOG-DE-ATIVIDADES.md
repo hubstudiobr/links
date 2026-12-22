@@ -35,6 +35,15 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Status:** Em 22/12, arquivo e destino confirmados. Após regularização do acesso a anexos, vídeo de 1min04s e sugestão de legenda foram entregues no grupo Marketing SAAE às 13h15 (Cuiabá). Aprovação do cliente e publicação permanecem pendentes.
 
+
+### Planejamento de recuperação de Reels de dezembro — proposta
+
+**Demanda:** Pri quer recuperar as entregas atrasadas e aproveitar a visita de 23/12 para captar o que faltar.
+
+**Proposta editorial:** Lista de Presentes em 24/12 às 08h, se aprovada; descarte dos resíduos depois das festas em 26/12; orientação sobre a mudança da coleta orgânica em 29/12, antes da entrada em vigor em 04/01; e Promessas de Ano Novo em 31/12. Com Chafariz já publicado, a proposta totaliza cinco Reels no mês; tema férias como sexto, se houver material e prazo.
+
+**Status:** Proposta para decisão de Pri. Apenas Chafariz V3 e Lista de Presentes estavam localizados na pasta Editados de dezembro. Confirmar captação dos temas restantes, edição, validação operacional das rotas da coleta com a equipe responsável e aprovação antes de publicar. Nenhuma nova publicação ou programação realizada nesta etapa.
+
 ---
 
 ## 21 de dezembro de 2026 — ChatGPT (Gabs)
