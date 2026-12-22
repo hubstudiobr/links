@@ -44,6 +44,8 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Status:** Proposta para decisão de Pri. Apenas Chafariz V3 e Lista de Presentes estavam localizados na pasta Editados de dezembro. Confirmar captação dos temas restantes, edição, validação operacional das rotas da coleta com a equipe responsável e aprovação antes de publicar. Nenhuma nova publicação ou programação realizada nesta etapa.
 
+**Atualização às 13h30:** Triagem de 49 arquivos de dezembro concluída. Chafariz já publicado; entrevistas de Natal e Ano Novo foram reunidas por Pri em um único vídeo, Lista de Presentes, já enviado para aprovação. Portanto, a proposta de publicar Promessas de Ano Novo separadamente fica cancelada. O único tema captado que resta editar identificado na triagem é Resíduos pós-festas (C2731–C2738); pré-montagem de 35,6 segundos preparada, ainda não finalizada/aprovada, com necessidade de imagens de cobertura no trecho de locução. A mudança da coleta precisa ser gravada e validada; Pri deseja publicar ainda nesta semana. Com Chafariz, Lista de Presentes, Resíduos e Coleta, o planejamento revisado reúne quatro Reels, dois a menos que a meta mensal de seis, sujeito às aprovações e gravações. Nenhuma nova programação/publicação.
+
 ---
 
 ## 21 de dezembro de 2026 — ChatGPT (Gabs)
