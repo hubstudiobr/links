@@ -33,7 +33,7 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Decisão:** Envio programado para 22/12, às 08h (Cuiabá), exclusivamente para aprovação do cliente. Legenda proposta com foco em atitudes cotidianas de cuidado com água e resíduos no Natal.
 
-**Status:** Em 22/12, arquivo e destino confirmados. O envio não foi concluído; aprovação e publicação permanecem pendentes.
+**Status:** Em 22/12, arquivo e destino confirmados. Após regularização do acesso a anexos, vídeo de 1min04s e sugestão de legenda foram entregues no grupo Marketing SAAE às 13h15 (Cuiabá). Aprovação do cliente e publicação permanecem pendentes.
 
 ---
 
