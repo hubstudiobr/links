@@ -33,7 +33,7 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Decisão:** Envio programado para 22/12, às 08h (Cuiabá), exclusivamente para aprovação do cliente. Legenda proposta com foco em atitudes cotidianas de cuidado com água e resíduos no Natal.
 
-**Status:** Em 22/12, arquivo e destino confirmados. Após regularização do acesso a anexos, vídeo de 1min04s e sugestão de legenda foram entregues no grupo Marketing SAAE às 13h15 (Cuiabá). Aprovação do cliente e publicação permanecem pendentes.
+**Status:** Em 22/12, arquivo e destino confirmados. Após regularização do acesso a anexos, vídeo de 1min04s e sugestão de legenda foram entregues no grupo Marketing SAAE às 13h15 (Cuiabá). Às 13h59, Pri informou a aprovação de Ildo e autorizou postagem imediata, em substituição à proposta de 24/12. Publicado em 22/12 às 14h02 (Cuiabá) no Facebook SAAE Nova Mutum e Instagram @saaenovamutum, com a mesma legenda enviada para aprovação, conforme confirmação da lista de publicados do Meta (Reel 1min05s, ID 122158538181032418).
 
 
 ### Planejamento de recuperação de Reels de dezembro — proposta
