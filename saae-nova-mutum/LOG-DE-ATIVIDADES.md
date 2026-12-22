@@ -33,7 +33,7 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Decisão:** Envio programado para 22/12, às 08h (Cuiabá), exclusivamente para aprovação do cliente. Legenda proposta com foco em atitudes cotidianas de cuidado com água e resíduos no Natal.
 
-**Status:** Arquivo localizado e envio agendado; aprovação, envio efetivo e publicação ainda pendentes.
+**Status:** Em 22/12, arquivo e destino confirmados. O envio não foi concluído; aprovação e publicação permanecem pendentes.
 
 ---
 
