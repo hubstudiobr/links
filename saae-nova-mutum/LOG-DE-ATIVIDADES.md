@@ -25,7 +25,7 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Direção:** Vídeo de utilidade pública com apresentação gravada e calendário animado, explicando o fim da coleta orgânica aos sábados e a alternância semanal das rotas (segunda/quarta/sexta e terça/quinta), sem afirmar qual sequência se aplica a cada bairro antes da validação operacional.
 
-**Status:** Primeira versão proposta para revisão de Pri. Roteiro, calendário por bairro, ordem de início das rotas, gravação e eventual publicação dependem de validação; não enviado ao cliente nem publicado.
+**Status:** Em 22/12 às 13h22, roteiro enviado ao Ezaque no WhatsApp, com proposta de publicação ainda na mesma semana. O texto esclarece que a alternância se aplica a alguns bairros e que outras regiões mantêm dias fixos. Validação da ordem inicial de cada rota, gravação e aprovação permanecem pendentes; não publicado.
 
 ### Lista de presentes do SAAE — aprovação
 
