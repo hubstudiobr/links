@@ -29,7 +29,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Nova direção sugerida por Pri:** Aproveitar a chegada de 2027 para incentivar a consulta ao site oficial do SAAE (saaenm.com.br), especialmente calendário de coleta por bairro, canais de atendimento e comunicados. Orientar a população a acompanhar as atualizações; não afirmar que as novas rotas ou números já estão disponíveis antes de confirmação. Preferir esta pauta à proposta de hidrômetro para a captação de fim de ano.
 
-**Status:** Novas versões para revisão de Pri antes da captação; não aprovadas, enviadas ao cliente ou publicadas.
+**Alinhamento de Pri às 05h38:** Gostou de “O trabalho continua” e da pauta de vazamento. Reorientar esta última para aumento atípico da conta de água. A orientação confirmada em conversa de trabalho de 22/12 é buscar o SAAE prontamente com a fatura para análise individual do histórico e da instalação; orientar reparo por profissional contratado pelo responsável pelo imóvel quando identificado vazamento interno. Vídeo educativo independente de ocorrências específicas, sem exposição de moradores, acusações ou promessa de desconto. O roteiro do site ainda precisa de refinamento.
+
+**Status:** Direções de boas festas e vazamento aceitas por Pri; novo texto de vazamento para validação. Captação/publicação não confirmadas.
 
 ---
 
