@@ -19,6 +19,22 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 23 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Novo fluxo de direção de arte SAAE
+
+**Decisão da Pri:** adotar o chat Designer Saae no Codex, que usa as skills e o design system que ela desenvolveu. Gabs prepara os briefings, alinha a direção com o Designer e apresenta a proposta à Pri. Somente após o OK expresso da Pri, Gabs solicita ao Designer a criação; não confundir aprovação da direção com aprovação final ou autorização de publicação.
+
+**25/12:** a versão do Designer com lettering manuscrito, fechamento integrado ao armário, logotipo oficial branco e gota suspensa na torneira foi aprovada pela Pri e substitui a V1 de Gabs. Preservar a arte final aprovada.
+
+**27/12:** proposta do Designer de carrossel consultivo, com calendário, fundo claro, azul/verde institucionais, datas e dias de coleta em destaque, sem personagens. Aguardar confirmação da divergência Colina I e rotas definitivas.
+
+**30/12:** proposta do Designer de ilustração editorial com humor para “5 metas para 2027 que não envolvem academia”, número 5 protagonista, referência fitness, uma meta por slide e Heróis do Saneamento originais (Hidro e Flora) quando apropriado.
+
+**Status:** as duas direções foram apresentadas a Pri e aguardam seu OK. Nenhuma nova arte gerada, alterada ou publicada nesta etapa.
+
+---
+
+## 23 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Post 25/12 — economia de água depois da ceia
 
 **Decisão:** Pri aprovou o conceito visual de uma pia com pilha exagerada de louça após a ceia, fotografia conceitual realista, tipografia editorial com 12 e 40 em destaque e assinatura azul: “A ceia foi para 12 pessoas. A louça, aparentemente, para 40.” Orientação: “Mesmo com tanta louça, dá para economizar água: feche a torneira enquanto ensaboa.”
