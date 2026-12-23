@@ -19,6 +19,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 23 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Boas festas 2026–2027 — roteiro construído com falas do acervo
+
+**Demanda:** Pri e Ezaque propuseram compor uma nova mensagem de fim de ano com recortes de palavras e falas reais dos vídeos do SAAE produzidos em 2026, sem nova locução, distinta do vídeo de Natal com funcionários.
+
+**Encaminhamento:** Solicitado ao Claude Code na Fábrica de IA o levantamento do acervo de janeiro a dezembro, decupagem com transcrição, arquivo, entrada e saída de cada corte e duas propostas de roteiro de 25–35 segundos. Priorizar voz real, diversidade de pessoas e frentes de saneamento, fluidez, contexto fiel e mensagem humana para 2027.
+
+**Status:** Claude confirmou início do levantamento. Roteiro-base e mapa de cortes aguardam revisão de Pri; nenhuma edição final ou publicação autorizada nesta etapa.
+
+---
+
+## 23 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Impulsionamento do Reel Lista de Presentes — veiculação confirmada
 
 **Demanda:** Impulsionar o Reel de Natal publicado em 22/12, com objetivo de visualizações de vídeo, R$ 20 por dia e encerramento em 25/12. Configuração aprovada: público de Nova Mutum, raio de 10 milhas, 18–65+, Facebook e Instagram, sem expansão geográfica.
