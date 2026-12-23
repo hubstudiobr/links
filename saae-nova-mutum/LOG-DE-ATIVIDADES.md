@@ -19,6 +19,14 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 23 de dezembro de 2026 — ChatGPT (Gabs)
 
+**Carrosséis:** Pri pediu segurar a peça de coleta de 27/12; aprovou seguir com Metas 2027 de 30/12. O Designer recebeu a autorização de produzir a capa para validação da identidade visual antes das demais páginas. Sem publicação.
+
+**Arte da louça:** Designer confirmou PNG com a gota e logo oficial branca; Gabs verificou visualmente e entregou o arquivo final em privado à Pri (SAAE-Ceia-Natal-Final-com-Logo.png). 
+
+---
+
+## 23 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Novo fluxo de direção de arte SAAE
 
 **Decisão da Pri:** adotar o chat Designer Saae no Codex, que usa as skills e o design system que ela desenvolveu. Gabs prepara os briefings, alinha a direção com o Designer e apresenta a proposta à Pri. Somente após o OK expresso da Pri, Gabs solicita ao Designer a criação; não confundir aprovação da direção com aprovação final ou autorização de publicação.
