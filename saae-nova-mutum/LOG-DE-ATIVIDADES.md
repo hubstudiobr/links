@@ -38,6 +38,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Às 07h15:** Pri autorizou encaminhar a edição de Resíduos pós-festas à Fábrica SAAE no Claude Code; brief e cortes entregues, com sugestão editorial de publicação em 28/12 às 08h após aprovação (não programado). Pri pediu também a extração do áudio do Chafariz V3 para rádio, com envio ao Ezaque por Gabs; extração solicitada como prioridade, iniciou no Claude. Aguardar arquivo, verificar duração e entregar ao contato autorizado. Nenhuma nova publicação ou envio ao cliente confirmado ainda. **Atualização às 07h21:** Claude exportou áudio integral de 29,1 segundos (MP3 e WAV, pasta `H:\SAAE 2026\12_DEZEMBRO\ENTREGA RÁDIO`). Arquivos disponibilizados à Pri no chat. WhatsApp de clientes indisponível na etapa de anexo; envio direto ao Ezaque permanece pendente. Pri está a caminho de Nova Mutum e não pode operar o computador. Resíduos segue em edição.
 
+
+**Captação de 23/12, às 07h30–07h35:** Pri definiu os roteiros “Vazamento oculto” (vídeo, rádio e TV de até 30 s, teste de hidrômetro, profissional especializado e contato com SAAE com a fatura) e “Natal de quem cuida” (25–30 s, falas curtas de sete funcionários e encerramento coletivo). PDF com os dois mais o comunicado de coleta orgânica entregue à Pri. A pedido dela, foi proposta nova abertura do comunicado, mais direta: "Em janeiro, a coleta de lixo orgânico de Nova Mutum passa por mudanças." O texto informa início em 04/01, fim da coleta aos sábados, alternância em alguns bairros e orienta consultar o calendário do bairro em saaenm.com.br. Versão em revisão; calendário específico e publicação ainda pendentes.
+
 ---
 
 ## 22 de dezembro de 2026 — ChatGPT (Gabs)
