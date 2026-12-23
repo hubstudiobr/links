@@ -27,6 +27,8 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Revisão (05h34):** Pri rejeitou os três roteiros iniciais. Descartada a pauta de descarte de óleo, pois o SAAE ainda não atua nessa frente. Nova proposta: Natal com reconhecimento de quem trabalha durante as festas; boas festas com continuidade do cuidado com a cidade e valorização do saneamento; teste simples de hidrômetro para identificar possível vazamento na instalação interna, sem afirmar diagnóstico definitivo.
 
+**Nova direção sugerida por Pri:** Aproveitar a chegada de 2027 para incentivar a consulta ao site oficial do SAAE (saaenm.com.br), especialmente calendário de coleta por bairro, canais de atendimento e comunicados. Orientar a população a acompanhar as atualizações; não afirmar que as novas rotas ou números já estão disponíveis antes de confirmação. Preferir esta pauta à proposta de hidrômetro para a captação de fim de ano.
+
 **Status:** Novas versões para revisão de Pri antes da captação; não aprovadas, enviadas ao cliente ou publicadas.
 
 ---
