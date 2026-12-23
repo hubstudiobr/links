@@ -17,6 +17,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 23 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Captação extra — três roteiros para o fim de ano
+
+**Demanda:** Pri solicitou três roteiros curtos para aproveitar a visita a Nova Mutum em 23/12: um de Natal, um de boas festas e um de saneamento.
+
+**Proposta:** Natal centrado nos reencontros e acolhimento; boas festas com reconhecimento da equipe e da rotina de cuidados da cidade, válido após 25/12; vídeo educativo sobre óleo e gordura na pia, explicando o risco de entupimento e orientando separar o óleo usado, depois de frio, em recipiente fechado para destinação adequada, sem indicar ponto local não confirmado.
+
+**Status:** Roteiros propostos para revisão de Pri ao acordar. Captação, aprovação e publicação ainda não confirmadas. Não enviar ao cliente nem programar sem validação.
+
+---
+
 ## 22 de dezembro de 2026 — ChatGPT (Gabs)
 
 ### Coleta orgânica — roteiro explicativo sobre o novo calendário
