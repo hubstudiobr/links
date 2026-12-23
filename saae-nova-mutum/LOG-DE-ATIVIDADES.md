@@ -35,6 +35,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Rechecagem às 07h13:** Os 47 brutos e dois MP4 na raiz permanecem os mesmos da triagem de 22/12; a pasta EDITADOS contém Chafariz V3 e Lista de Presentes. O único tema captado e ainda sem finalização identificado é Resíduos pós-festas (pré-montagem 35,6 s, falta cobertura visual, legendas, trilha e acabamento); Promessas de Ano Novo já integra Lista de Presentes. Com três Reels publicados no mês, incluindo a tarifa, faltam três para a meta de seis: finalizar Resíduos e priorizar a captação do comunicado de coleta (após validação operacional) e do alerta sobre conta alta/vazamento; O trabalho continua é opção adicional. Recomendação comunicada à Pri, sem nova aprovação, edição ou publicação nesta checagem.
 
+
+**Às 07h15:** Pri autorizou encaminhar a edição de Resíduos pós-festas à Fábrica SAAE no Claude Code; brief e cortes entregues, com sugestão editorial de publicação em 28/12 às 08h após aprovação (não programado). Pri pediu também a extração do áudio do Chafariz V3 para rádio, com envio ao Ezaque por Gabs; extração solicitada como prioridade, iniciou no Claude. Aguardar arquivo, verificar duração e entregar ao contato autorizado. Nenhuma nova publicação ou envio ao cliente confirmado ainda.
+
 ---
 
 ## 22 de dezembro de 2026 — ChatGPT (Gabs)
