@@ -19,6 +19,14 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 23 de dezembro de 2026 — ChatGPT (Gabs)
 
+**Boas festas 2026–2027:** Claude concluiu levantamento do acervo (1.388 vídeos localizados; 881 transcrições aproveitadas) e apresentou duas propostas com falas reais de cerca de 28–29 segundos: “O que te faz levantar todo dia?” e “Não é só sobre água”. Gabs verificou os caminhos e timecodes dos 21 cortes principais e encaminhou o PDF e mapa de cortes à Pri para revisão, recomendando a segunda opção com simplificação da passagem de tempos de empresa. Identidades, uso de imagem e encaixe final de áudio ainda requerem validação. Sem edição final, publicação ou envio ao cliente.
+
+**Metas 2027:** após feedback sobre tamanho da tipografia, Designer entregou capa V2 com margens seguras e assinatura oficial. Gabs apresentou versão e prévia de grade à Pri e recomendou meio-termo de escala entre V1 e V2. Aguardar aprovação da composição antes dos demais slides, mantendo coleta de 27/12 suspensa.
+
+---
+
+## 23 de dezembro de 2026 — ChatGPT (Gabs)
+
 **Carrosséis:** Pri pediu segurar a peça de coleta de 27/12; aprovou seguir com Metas 2027 de 30/12. O Designer recebeu a autorização de produzir a capa para validação da identidade visual antes das demais páginas. Sem publicação.
 
 **Arte da louça:** Designer confirmou PNG com a gota e logo oficial branca; Gabs verificou visualmente e entregou o arquivo final em privado à Pri (SAAE-Ceia-Natal-Final-com-Logo.png). 
