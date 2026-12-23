@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 23 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Impulsionamento do Reel Lista de Presentes — veiculação confirmada
+
+**Demanda:** Impulsionar o Reel de Natal publicado em 22/12, com objetivo de visualizações de vídeo, R$ 20 por dia e encerramento em 25/12. Configuração aprovada: público de Nova Mutum, raio de 10 milhas, 18–65+, Facebook e Instagram, sem expansão geográfica.
+
+**Status:** O anúncio, enviado em 23/12 às 08h10 para análise, foi confirmado ativo na Meta Business Suite e já entregava 243 visualizações, 217 visualizadores, 39 ThruPlays e gasto de R$ 1,01 na primeira conferência após aprovação. Orçamento e prazo mantidos. Pri informada; monitoramento de aprovação encerrado.
+
+---
+
+## 23 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Captação extra — três roteiros para o fim de ano
 
 **Demanda:** Pri solicitou três roteiros curtos para aproveitar a visita a Nova Mutum em 23/12: um de Natal, um de boas festas e um de saneamento.
