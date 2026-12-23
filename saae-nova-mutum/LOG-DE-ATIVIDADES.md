@@ -33,6 +33,8 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Status:** Direções de boas festas e vazamento aceitas por Pri; novo texto de vazamento para validação. Captação/publicação não confirmadas.
 
+**Rechecagem às 07h13:** Os 47 brutos e dois MP4 na raiz permanecem os mesmos da triagem de 22/12; a pasta EDITADOS contém Chafariz V3 e Lista de Presentes. O único tema captado e ainda sem finalização identificado é Resíduos pós-festas (pré-montagem 35,6 s, falta cobertura visual, legendas, trilha e acabamento); Promessas de Ano Novo já integra Lista de Presentes. Com três Reels publicados no mês, incluindo a tarifa, faltam três para a meta de seis: finalizar Resíduos e priorizar a captação do comunicado de coleta (após validação operacional) e do alerta sobre conta alta/vazamento; O trabalho continua é opção adicional. Recomendação comunicada à Pri, sem nova aprovação, edição ou publicação nesta checagem.
+
 ---
 
 ## 22 de dezembro de 2026 — ChatGPT (Gabs)
