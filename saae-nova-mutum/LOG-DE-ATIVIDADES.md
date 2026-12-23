@@ -19,6 +19,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 23 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Post 25/12 — economia de água depois da ceia
+
+**Decisão:** Pri aprovou o conceito visual de uma pia com pilha exagerada de louça após a ceia, fotografia conceitual realista, tipografia editorial com 12 e 40 em destaque e assinatura azul: “A ceia foi para 12 pessoas. A louça, aparentemente, para 40.” Orientação: “Mesmo com tanta louça, dá para economizar água: feche a torneira enquanto ensaboa.”
+
+**Entrega:** V1 em 1080 × 1350, com assinatura branca oficial original recuperada do design system canônico no GitHub, enviada para revisão de Pri. Sem publicação ou envio ao cliente.
+
+**Fluxo de aprovação:** Acesso ao Trello Studio Virtually confirmado, inclusive listas DEMANDA DO CLIENTE e REVISÃO E APROVAÇÃO DO CLIENTE no SAAE. Acompanhamento de novas demandas e retornos configurado, sem enviar materiais não validados.
+
+---
+
+## 23 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Boas festas 2026–2027 — roteiro construído com falas do acervo
 
 **Demanda:** Pri e Ezaque propuseram compor uma nova mensagem de fim de ano com recortes de palavras e falas reais dos vídeos do SAAE produzidos em 2026, sem nova locução, distinta do vídeo de Natal com funcionários.
