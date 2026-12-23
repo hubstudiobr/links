@@ -25,7 +25,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Proposta:** Natal centrado nos reencontros e acolhimento; boas festas com reconhecimento da equipe e da rotina de cuidados da cidade, válido após 25/12; vídeo educativo sobre óleo e gordura na pia, explicando o risco de entupimento e orientando separar o óleo usado, depois de frio, em recipiente fechado para destinação adequada, sem indicar ponto local não confirmado.
 
-**Status:** Roteiros propostos para revisão de Pri ao acordar. Captação, aprovação e publicação ainda não confirmadas. Não enviar ao cliente nem programar sem validação.
+**Revisão (05h34):** Pri rejeitou os três roteiros iniciais. Descartada a pauta de descarte de óleo, pois o SAAE ainda não atua nessa frente. Nova proposta: Natal com reconhecimento de quem trabalha durante as festas; boas festas com continuidade do cuidado com a cidade e valorização do saneamento; teste simples de hidrômetro para identificar possível vazamento na instalação interna, sem afirmar diagnóstico definitivo.
+
+**Status:** Novas versões para revisão de Pri antes da captação; não aprovadas, enviadas ao cliente ou publicadas.
 
 ---
 
