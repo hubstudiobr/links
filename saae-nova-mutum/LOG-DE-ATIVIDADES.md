@@ -23,9 +23,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Entrega:** vídeo institucional de Natal com falas dos colaboradores, editado pela Fábrica de IA a partir da pré-edição de Pri. Encerramento com árvore realista, cinco rostos como enfeites e logo oficial horizontal branca. Após revisão, removido apenas o antigo contorno de luz da transição (V2); Pri aprovou a composição e adicionou a trilha no CapCut. Arquivo final recebido e validado em 1080 × 1920, 28,5 segundos.
 
-**Legenda sugerida:** “Você talvez não conheça todos esses rostos, mas o trabalho deles faz parte da sua rotina e da vida de Nova Mutum. Hoje, são eles que têm uma mensagem especial para você e sua família. 🎄💙 De toda a equipe do SAAE, um Feliz Natal!” #SAAENovaMutum #NovaMutum #FelizNatal #NatalDeQuemCuida.
+**Legenda aprovada por Pri às 03h50:** “Você talvez não conheça todos esses rostos, mas o trabalho deles faz parte da sua rotina e da vida de Nova Mutum. Hoje, são eles que têm uma mensagem especial para você e sua família. 🎄💙 De toda a equipe do SAAE, um Feliz Natal!” #SAAENovaMutum #NovaMutum #FelizNatal #NatalDeQuemCuida.
 
-**Status:** vídeo final pronto; aprovação do cliente prevista às 06h59, junto da arte da louça de 25/12. Publicar o vídeo em Instagram e Facebook somente após aprovação inequívoca do cliente. Legenda aguardando eventual retorno de Pri. Ainda não enviado nem publicado.
+**Status:** vídeo final pronto; aprovação do cliente prevista às 06h59, junto da arte da louça de 25/12. Publicar o vídeo em Instagram e Facebook somente após aprovação inequívoca do cliente. Legenda aprovada por Pri. Ainda não enviado nem publicado.
 
 ---
 
