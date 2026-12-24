@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 24 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Natal de quem cuida — publicação confirmada
+
+**Status:** Reel publicado em 24/12 às 13h (Cuiabá) no Instagram @saaenovamutum e Facebook SAAE Nova Mutum; ambas as publicações verificadas na aba Publicados da Meta Business Suite. Arte pós-ceia permanece programada para 25/12 às 10h, com conferência prevista após a publicação.
+
+**Organização de arquivos:** V1 e V2 intermediárias movidas para a Lixeira recuperável, conforme orientação da Pri. Arquivos finais e capa preservados; nada excluído definitivamente.
+
+---
+
+## 24 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Natal de quem cuida e arte pós-ceia — programação
 
 **Entregas e decisões:** vídeo final enviado ao Marketing SAAE às 07h00 e arte da louça às 07h02. Ezaque elogiou o vídeo e pediu capa; Ildo confirmou que ficou ótimo. Pri aprovou em 09h23 a capa personalizada e a publicação, e definiu o horário das 13h para coincidir com o encerramento do expediente. Capa criada com frame real da árvore de cinco colaboradores do corte final, título em Montserrat e logomarca horizontal branca original, com recorte de grade conferido.
