@@ -17,6 +17,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 24 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Natal de quem cuida — finalização e aprovação
+
+**Entrega:** vídeo institucional de Natal com falas dos colaboradores, editado pela Fábrica de IA a partir da pré-edição de Pri. Encerramento com árvore realista, cinco rostos como enfeites e logo oficial horizontal branca. Após revisão, removido apenas o antigo contorno de luz da transição (V2); Pri aprovou a composição e adicionou a trilha no CapCut. Arquivo final recebido e validado em 1080 × 1920, 28,5 segundos.
+
+**Legenda sugerida:** “Você talvez não conheça todos esses rostos, mas o trabalho deles faz parte da sua rotina e da vida de Nova Mutum. Hoje, são eles que têm uma mensagem especial para você e sua família. 🎄💙 De toda a equipe do SAAE, um Feliz Natal!” #SAAENovaMutum #NovaMutum #FelizNatal #NatalDeQuemCuida.
+
+**Status:** vídeo final pronto; aprovação do cliente prevista às 06h59, junto da arte da louça de 25/12. Publicar o vídeo em Instagram e Facebook somente após aprovação inequívoca do cliente. Legenda aguardando eventual retorno de Pri. Ainda não enviado nem publicado.
+
+---
+
 ## 23 de dezembro de 2026 — ChatGPT (Gabs)
 
 **Boas festas 2026–2027:** Claude concluiu levantamento do acervo (1.388 vídeos localizados; 881 transcrições aproveitadas) e apresentou duas propostas com falas reais de cerca de 28–29 segundos: “O que te faz levantar todo dia?” e “Não é só sobre água”. Gabs verificou os caminhos e timecodes dos 21 cortes principais e encaminhou o PDF e mapa de cortes à Pri para revisão, recomendando a segunda opção com simplificação da passagem de tempos de empresa. Identidades, uso de imagem e encaixe final de áudio ainda requerem validação. Sem edição final, publicação ou envio ao cliente.
