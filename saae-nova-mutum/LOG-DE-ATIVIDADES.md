@@ -17,6 +17,14 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 25 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Arte pós-ceia — publicação confirmada
+
+**Status:** Meta Business Suite, aba Publicados, confirmou a publicação de “Depois da ceia, a louça fica!” em 25/12 às 10h (America/Cuiaba), no Instagram @saaenovamutum e Facebook SAAE Nova Mutum, com a legenda aprovada sobre fechar a torneira enquanto ensaboa. Conferência às 10h20; as duas entradas são distintas (Instagram 17893828347478568; Facebook 122158836969032418). Sem republicação ou impulsionamento nesta rodada.
+
+---
+
 ## 24 de dezembro de 2026 — ChatGPT (Gabs)
 
 ### Natal de quem cuida — publicação confirmada
