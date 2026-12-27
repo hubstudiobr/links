@@ -25,7 +25,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Encaminhamento:** Fábrica de IA recebeu pedido de duas pranchas visuais comparáveis (abertura, corpo e encerramento) e sugestão de roteiro híbrido escrito, identificando falas reais e fontes/timecodes. Sem gerar locução, renderizar a montagem final ou publicar antes do novo alinhamento.
 
-**Status:** conceito aprovado; visual e roteiro híbrido em revisão. Aprovação do cliente prevista para 28/12.
+**Entrega às 19h04:** Fábrica produziu `DIREÇÕES DE ARTE E ROTEIRO HÍBRIDO - O ANO GIRA.pdf`, com A (Número-janela, recorte de imagens reais nos algarismos) e B (Mostrador, enquadramento circular), roteiro de 34 s com alternativa de 29 s. ReCiclo limitado a 1,5 s de apoio e Tainara excluída. Gabs verificou as pranchas e entregou à Pri no privado, recomendando A e 29 s, mantendo validação de identidade, vínculo e imagem dos colaboradores antes da montagem.
+
+**Status:** conceito aprovado; novas prévias entregues. Aguarda escolha da Pri e validação do roteiro. Nenhuma locução, render final ou publicação autorizada. Aprovação do cliente prevista para 28/12.
 
 ---
 
