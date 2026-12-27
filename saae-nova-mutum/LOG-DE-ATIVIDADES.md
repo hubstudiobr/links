@@ -29,7 +29,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Alinhamento às 19h18:** Pri aprovou a direção A (Número-janela) e solicitou storyboard completo para validar o elenco antes da montagem. Fábrica recebeu solicitação de V3 com quadros reais, prancha de todos os rostos selecionados, nomes a confirmar, fontes/timecodes e roteiro híbrido. A duração de 29 s permanece proposta, não aprovação definitiva do roteiro.
 
-**Status:** direção A aprovada; V3 e elenco em preparação para validação de Pri. Nenhuma locução, render final ou publicação autorizada. Aprovação do cliente prevista para 28/12.
+**Entrega às 19h26:** Storyboard V3 (8 páginas, 13 cenas, 29,4 s) e prancha JPG de elenco numerado enviados à Pri no privado. Roteiro híbrido diferencia locução futura de falas reais, ReCiclo limitado a 1,5 s; seis gravações com rostos na versão curta e uma opcional na de 34 s. Identidades e vínculos aguardam confirmação da Pri; gravação nominal de Tainara excluída, confirmar que não aparece nas demais imagens.
+
+**Status:** direção A aprovada; storyboard e elenco entregues, aguardando validação da Pri. Nenhuma locução, montagem final ou publicação autorizada. Aprovação do cliente prevista para 28/12.
 
 ---
 
