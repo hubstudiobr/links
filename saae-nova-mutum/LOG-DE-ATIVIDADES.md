@@ -17,6 +17,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 27 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Boas festas 2026–2027 — revisão do storyboard “O ano gira”
+
+**Decisões:** Pri aprovou o conceito do contador do hidrômetro e a rotação de 2026 para 2027, mas solicitou revisão da direção de arte: o layout atual não tem força visual suficiente. Remover Tainara, que não integra mais a equipe; reduzir a presença do ReCiclo e equilibrar os demais serviços e pessoas. Preservar o conceito e a composição humana, com linguagem editorial institucional mais sofisticada. Pri também sugeriu locução-base curta intercalada com depoimentos reais, para dar fluidez sem depender de recortar todas as frases do acervo.
+
+**Encaminhamento:** Fábrica de IA recebeu pedido de duas pranchas visuais comparáveis (abertura, corpo e encerramento) e sugestão de roteiro híbrido escrito, identificando falas reais e fontes/timecodes. Sem gerar locução, renderizar a montagem final ou publicar antes do novo alinhamento.
+
+**Status:** conceito aprovado; visual e roteiro híbrido em revisão. Aprovação do cliente prevista para 28/12.
+
+---
+
 ## 25 de dezembro de 2026 — ChatGPT (Gabs)
 
 ### Arte pós-ceia — publicação confirmada
