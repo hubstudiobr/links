@@ -27,7 +27,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Entrega às 19h04:** Fábrica produziu `DIREÇÕES DE ARTE E ROTEIRO HÍBRIDO - O ANO GIRA.pdf`, com A (Número-janela, recorte de imagens reais nos algarismos) e B (Mostrador, enquadramento circular), roteiro de 34 s com alternativa de 29 s. ReCiclo limitado a 1,5 s de apoio e Tainara excluída. Gabs verificou as pranchas e entregou à Pri no privado, recomendando A e 29 s, mantendo validação de identidade, vínculo e imagem dos colaboradores antes da montagem.
 
-**Status:** conceito aprovado; novas prévias entregues. Aguarda escolha da Pri e validação do roteiro. Nenhuma locução, render final ou publicação autorizada. Aprovação do cliente prevista para 28/12.
+**Alinhamento às 19h18:** Pri aprovou a direção A (Número-janela) e solicitou storyboard completo para validar o elenco antes da montagem. Fábrica recebeu solicitação de V3 com quadros reais, prancha de todos os rostos selecionados, nomes a confirmar, fontes/timecodes e roteiro híbrido. A duração de 29 s permanece proposta, não aprovação definitiva do roteiro.
+
+**Status:** direção A aprovada; V3 e elenco em preparação para validação de Pri. Nenhuma locução, render final ou publicação autorizada. Aprovação do cliente prevista para 28/12.
 
 ---
 
