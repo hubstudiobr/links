@@ -19,6 +19,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Carrossel aprovado internamente e reformulação dos estáticos
+
+**Decisões:** Pri aprovou os sete slides do carrossel “5 metas para 2027 que não envolvem academia” e os seis temas dos estáticos, mas solicitou reformular o layout de todas as seis peças, incluindo a de agulhas. Produzir uma por vez, com validação conjunta, fotografia conceitual/imagens geradas quando pertinentes e composição editorial mais elaborada, mantendo o design system.
+
+**Entregas:** carrossel anexado na íntegra ao [cartão de revisão](https://trello.com/c/frgmGq8g) (sete PNGs, PDF, capa correta, legenda e menções a Ildo e Ezaque). Vídeo Ano Novo V3 encaminhado no WhatsApp às 08h20 e anexado ao [cartão](https://trello.com/c/M3qdgYXx) em versão compactada para revisão, preservado o original HD. Primeira prévia reformulada: “Água limpa começa na caixa.” com fotografia conceitual, orientação de higienização semestral e fechamento do reservatório.
+
+**Status:** carrossel e vídeo aguardam aprovação do cliente; nenhuma publicação realizada nesta etapa. Primeira arte V2 aguarda aprovação visual da Pri; demais cinco serão trabalhadas individualmente.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Pacote de estáticos para revisão — 30/12 e início de 2027
 
 **Demanda:** Pri autorizou concluir o carrossel Metas 2027 e desenvolver seis estáticos de temas variados, com pesquisa no segmento e design system SAAE. Entrega interna antecipada para que ela possa selecionar e aprovar ao acordar.
