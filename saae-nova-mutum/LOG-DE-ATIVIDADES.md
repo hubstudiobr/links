@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Acompanhamento de comentários nas redes sociais
+
+**Decisão:** Pri autorizou a rotina de triagem dos comentários públicos no Instagram e Facebook do SAAE, de manhã e à tarde. Responder dúvidas simples somente com informações oficiais confirmadas, em tom institucional e objetivo. Reclamações, sugestões que dependam de decisão, questões políticas e casos específicos serão encaminhados à Pri para validação. Evitar respostas duplicadas e não atuar sobre mensagens privadas ou moderar comentários sem orientação.
+
+**Status:** acesso confirmado no Meta Business Suite e rotina agendada para aproximadamente 8h e 16h (MT). Triagem inicial identificou comentários sobre a praça/chafariz que exigem avaliação; nenhuma resposta publicada nessa primeira verificação. Revisão das demais publicações pendente para a primeira rodada.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Prévia de desempenho de dezembro e avaliação de reforço de mídia
 
 **Consulta Meta Business Suite, 13h24–13h26 MT:** conteúdo Facebook e Instagram, 01–28/12, comparado a 01–30/11. Facebook: 107.083 visualizações (+734,5%); 836 orgânicas e 106.181 de anúncios conforme detalhe Meta. Instagram: 79.324 visualizações na própria plataforma (+658,6%), 18.021 orgânicas, 61.303 de anúncios; 25,4 mil de alcance, 994 interações. Não somar as 782 visualizações de Facebook exibidas também no cartão agregado do Instagram. Total de visualizações das duas plataformas: 186.407, ante 23.289 em novembro (Facebook 12.832, Instagram 10.457); cerca de 8 vezes o mês anterior. Aproximadamente 90% do volume de dezembro vem de mídia paga (não equivale a alcance de pessoas únicas).
