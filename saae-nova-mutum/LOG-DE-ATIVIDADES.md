@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Revisão V3 do estático sobre o metro cúbico
+
+**Decisão:** Pri aprovou a abordagem criativa “Quanto de água cabe na sua conta?” com apoio “Cada 1 m³ representa 1.000 litros de água.” Solicitou retirar a faixa branca inferior; a assinatura da logomarca normalmente fica à direita, e o espaço pode ser complementado pelo site.
+
+**Entrega:** V3 1080 × 1350 com fundo azul contínuo, cubo fotográfico, headline revisada, logo horizontal branco oficial obtido no acervo SAAE e endereço saaenm.com.br no lado esquerdo, sem faixa. Prévia entregue à Pri. Aguardar confirmação visual antes do Trello; nenhuma publicação.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Refinamento de redação publicitária e do estático sobre consumo
 
 **Feedback da Pri:** aprovou o tema de metro cúbico, mas a V2 entrega a equivalência antes de despertar interesse. A headline deve instigar a leitura e a equivalência de 1 m³ = 1.000 litros deve complementar o conceito; a legenda contextualiza e ensina a acompanhar o consumo, sem repetir a arte. Não aprovada para Trello.
