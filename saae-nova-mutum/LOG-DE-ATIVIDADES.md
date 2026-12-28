@@ -17,6 +17,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Boas festas 2026–2027 — prévia V1 de “O ano gira”
+
+**Decisões:** Pri validou a seleção dos colaboradores no storyboard V3 e escolheu a versão estendida com a última fala. Não identificar nomes em tela, evitar Tainara e excesso de imagens do ReCiclo. Ajustar seletivamente a cor dos brutos opacos, sem exageros; usar logo oficial horizontal branca no encerramento.
+
+**Entrega:** prévia interna V1 concluída e validada às 00h21, com 35,2 s, 1080 × 1920, 30 fps, H.264 e AAC estéreo. Arquivo `O ANO GIRA - PRÉVIA V1 (VOZ TEMPORÁRIA, SEM TRILHA).mp4` disponibilizado à Pri para revisão. A locução é guia temporária e a trilha não foi adicionada.
+
+**Status:** aguardando aprovação interna da Pri e definição da narração definitiva/trilha. Não enviado ao cliente nem publicado.
+
+---
+
 ## 27 de dezembro de 2026 — ChatGPT (Gabs)
 
 ### Boas festas 2026–2027 — revisão do storyboard “O ano gira”
