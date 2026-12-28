@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Aprovação das duas primeiras artes e revisão de chuva/esgoto
+
+**Decisão:** Pri aprovou a caixa-d’água V3 e o metro cúbico V3. Corrigiu a orientação anterior: segurar o Trello até concluir as seis artes e decidir quais entram na aprovação de dezembro e quais ficam para janeiro. Não subir novos cartões, versões, agendamentos ou publicações antes dessa definição. O cartão de caixa-d’água permanece com a V2 já anexada anteriormente; nenhuma nova ação no Trello após a correção.
+
+**Entrega:** terceira arte reformulada, “A chuva tem seu caminho. O esgoto também.”, com cena fotográfica conceitual de calha/drenagem pluvial, orientação prática, assinatura horizontal branca oficial à direita e site à esquerda, sem faixa. Formato 1080 × 1350. Prévia entregue à Pri; aguardar avaliação. Legenda deve contextualizar o risco de extravasamentos e retorno de esgoto quando redes são misturadas indevidamente.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Assinatura visual dos estáticos de água
 
 **Decisão:** Pri aprovou visualmente a V3 de metro cúbico, destacando a sofisticação da finalização sem faixa branca, com a marca horizontal branca à direita e o site à esquerda. Solicitou aplicar o mesmo acabamento à arte da caixa-d’água.
