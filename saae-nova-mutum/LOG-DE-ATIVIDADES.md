@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Primeira rodada de triagem dos comentários nas redes sociais
+
+**Execução (16h, MT):** consulta aos comentários públicos recentes e pendências antigas do Instagram e Facebook do SAAE; três respostas de utilidade pública publicadas e confirmadas (localização dos PEVs, descarte de restos de mobiliário de madeira, consulta dos materiais aceitos). Informações verificadas no [guia oficial de resíduos](https://www.saaenm.com.br/pagina/o-que-e-residuo-lixo). Não houve resposta a mensagens privadas, exclusão ou ocultação de comentários.
+
+**Encaminhamento:** comentários que exigem validação foram consolidados e enviados à Pri para avaliação com a equipe responsável. Sugestão editorial de janeiro: guia útil dos PEVs com localização, materiais aceitos e horários atualizados, condicionados à conferência operacional. Manter triagem diária e orientar somente com fatos verificados; não duplicar respostas.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Acompanhamento de comentários nas redes sociais
 
 **Decisão:** Pri autorizou a rotina de triagem dos comentários públicos no Instagram e Facebook do SAAE, de manhã e à tarde. Responder dúvidas simples somente com informações oficiais confirmadas, em tom institucional e objetivo. Reclamações, sugestões que dependam de decisão, questões políticas e casos específicos serão encaminhados à Pri para validação. Evitar respostas duplicadas e não atuar sobre mensagens privadas ou moderar comentários sem orientação.
