@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Pauta de chuva e esgoto adiada
+
+**Feedback:** Pri aprovou a qualidade estética da arte, mas orientou não abordar rede de esgoto ainda, pois a ETE está em construção. Reservar a V2 de chuva/esgoto para momento editorial oportuno, sem encaminhar nem publicar agora.
+
+**Proposta não aprovada ainda:** aproveitar o período chuvoso para falar de resíduos e horário da coleta (“A chuva leva o lixo. O problema fica.”), sem abordar esgotamento sanitário. Aguardar definição da Pri antes de produzir essa variação ou escolher outra pauta.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Aprovação das duas primeiras artes e revisão de chuva/esgoto
 
 **Decisão:** Pri aprovou a caixa-d’água V3 e o metro cúbico V3. Corrigiu a orientação anterior: segurar o Trello até concluir as seis artes e decidir quais entram na aprovação de dezembro e quais ficam para janeiro. Não subir novos cartões, versões, agendamentos ou publicações antes dessa definição. O cartão de caixa-d’água permanece com a V2 já anexada anteriormente; nenhuma nova ação no Trello após a correção.
