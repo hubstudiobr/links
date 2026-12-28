@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Descarte consciente com foco na triagem do ReCiclo
+
+**Decisão:** Pri aprovou o conceito “Nem tudo que sobra da festa é lixo.” e direcionou a comunicação para valorizar o trabalho de triagem do ReCiclo e a separação prévia na origem. Seringas e perfurocortantes serão tema de peça própria.
+
+**Entrega:** estático V1 1080 × 1350, composição fotográfica conceitual de mão enluvada separando garrafa PET, latas e papelão, headline aprovada, apoio “Separe os recicláveis dos resíduos orgânicos. Assim, você facilita a triagem do ReCiclo.”, assinatura horizontal oficial branca à direita e site à esquerda, sem faixa branca. PNG e SVG editável produzidos; prévia entregue em chat para validação visual. Destinação proposta 30/12. Não subir no Trello, publicar ou agendar até Pri definir.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Estático de descarte consciente (30/12, em criação)
 
 **Decisão:** Pri autorizou avançar com o tema descarte consciente e observou que a primeira proposta, “A festa passa. O lixo fica.”, se aproxima demais do post da louça pós-Natal. Reformular o enfoque para o potencial dos recicláveis, sem repetir a cena da ceia.
