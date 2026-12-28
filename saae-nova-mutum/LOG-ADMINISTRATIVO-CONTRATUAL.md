@@ -23,6 +23,15 @@ Este log **não** deve conter: textos de posts, roteiros, prompts de arte, ou de
 
 ---
 
+## 28/12/2026 — ChatGPT (Gabs) — Rotina mensal de relatórios
+
+- Pri solicitou que o relatório mensal passe a ser preparado automaticamente no início do mês, com diagnóstico e soluções para as dificuldades identificadas. Localizadas e estudadas as skills `relatorio-saae` (v2 vigente no próprio portal, v1 importada no studio-ops) e `relatorio-metricas`; prevalecem o processo v2 e as fontes atuais do projeto.
+- Revisados relatórios aprovados de outubro e novembro e a metodologia de equilíbrio contratual. Preservar layout vigente, distinção entre métricas orgânicas/pagas por plataforma, resultados de anúncios por objetivo, produção própria/terceiros, materiais extras e visitas independentes. Não presumir baixa de compensações ou validação da direção.
+- Agendado fechamento do mês anterior no dia 1 pela manhã (primeiro: dezembro/2026 em 01/01/2027), com conferência preventiva interna no dia 25 para identificar lacunas a tempo. Cruzar Meta Business Suite/Ads Manager, Trello e registros do GitHub; entregar HTML/PDF para revisão privada e recomendações priorizadas, apontando dados faltantes. Sem publicar no portal, enviar ao cliente ou alterar verba antes de autorização expressa.
+- Prévia de dezembro consultada em 28/12: 186.407 visualizações (Facebook 107.083 e Instagram 79.324, sem duplicar visualizações cruzadas), versus 23.289 em novembro. Aproximadamente 90% das views de dezembro são pagas; orgânicas quase dobraram. Manter anúncios atuais, sem aumento automático de verba. Recalcular métricas e gasto exclusivamente no período fechado; não usar prévia como resultado final.
+
+---
+
 ## 09/12/2026 — ChatGPT — Relatório de novembro aprovado por Pri e publicado no repositório do Portal
 
 - Pri aprovou a versão V3 e autorizou sua publicação no Portal do SAAE. Criado `relatorio-novembro-2026/index.html` e adicionado acesso “Novembro 2026” ao `saae-nova-mutum/index.html`, preservando os relatórios anteriores.
