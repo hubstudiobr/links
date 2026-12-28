@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Boas festas 2026–2027 — V3 aprovada internamente
+
+**Entrega:** V2 concluída com locução e trilha original do ElevenLabs, tratamento seletivo de cor e abertura sem sobreposição de vozes. A Pri aprovou a montagem; pediu conferência da fala de Ana, em que havia um trecho de voz de bastidor. Na V3, retirado esse fragmento e preservada a imagem integralmente (fluxo de vídeo idêntico). Arquivo `O ANO GIRA - V3 AUDIO CORRIGIDO.mp4`, 35,4 s, 1080 × 1920. Pri aprovou a V3 às 02h15, mantendo a locução por prazo.
+
+**Status:** envio para aprovação no grupo Marketing SAAE agendado para 28/12 às 07h, com Ezaque e Ildo marcados. Card [VÍDEO ANO NOVO | O ANO GIRA](https://trello.com/c/M3qdgYXx) criado na lista Revisão e Aprovação do Cliente; arquivo ainda a anexar. Não publicado. Carrossel 30/12 Metas 2027 aguarda validação da capa V2 e produção das demais páginas; peça do calendário de coleta suspensa até confirmação de rotas.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Boas festas 2026–2027 — prévia V1 de “O ano gira”
 
 **Decisões:** Pri validou a seleção dos colaboradores no storyboard V3 e escolheu a versão estendida com a última fala. Não identificar nomes em tela, evitar Tainara e excesso de imagens do ReCiclo. Ajustar seletivamente a cor dos brutos opacos, sem exageros; usar logo oficial horizontal branca no encerramento.
