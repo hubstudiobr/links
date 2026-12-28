@@ -19,6 +19,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Pacote de estáticos para revisão — 30/12 e início de 2027
+
+**Demanda:** Pri autorizou concluir o carrossel Metas 2027 e desenvolver seis estáticos de temas variados, com pesquisa no segmento e design system SAAE. Entrega interna antecipada para que ela possa selecionar e aprovar ao acordar.
+
+**Produção:** carrossel “5 metas para 2027 que não envolvem academia”, sete slides (capa V2 original, cinco metas e fechamento), 1080 × 1350. Seis artes 1080 × 1350 com logo oficial, Montserrat, e linguagens tipográfica, fotográfica e editorial: (1) higienização semestral de caixa-d’água; (2) o que significa 1 m³ na conta de água; (3) chuva não é esgoto; (4) agulhas não vão no reciclável; (5) sofá velho não vai na coleta comum; (6) reduzir tempo dos sacos na calçada, aproximando retirada do horário de coleta. Fontes oficiais registradas nos arquivos de legendas e orientações; evitar endereços/rotas sem confirmação e validar imagem de acervo do PEV antes de publicar.
+
+**Status:** 13 artes prontas para revisão interna, prévias e pacotes editáveis preparados. Nenhum material novo enviado ao cliente nem publicado. Vídeo de Ano Novo V3: card existente no Trello, navegador exige novo login para efetuar o anexo; WhatsApp de clientes conectado, envio 07h programado.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Boas festas 2026–2027 — V3 aprovada internamente
 
 **Entrega:** V2 concluída com locução e trilha original do ElevenLabs, tratamento seletivo de cor e abertura sem sobreposição de vozes. A Pri aprovou a montagem; pediu conferência da fala de Ana, em que havia um trecho de voz de bastidor. Na V3, retirado esse fragmento e preservada a imagem integralmente (fluxo de vídeo idêntico). Arquivo `O ANO GIRA - V3 AUDIO CORRIGIDO.mp4`, 35,4 s, 1080 × 1920. Pri aprovou a V3 às 02h15, mantendo a locução por prazo.
