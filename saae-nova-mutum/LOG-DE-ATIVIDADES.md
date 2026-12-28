@@ -19,6 +19,14 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Aprovação interna do ReCiclo V2
+
+**Decisão:** Pri aprovou a V2 de “Nem tudo que sobra da festa é lixo.”, com separação de recicláveis em casa, atmosfera pós-festas e sem rótulo de categoria no topo. Pauta indicada para 30/12, junto ao carrossel das metas proposto para 29/12. Aguardar autorização final de encaminhamento ao Trello e aprovação do cliente; não publicar nem agendar ainda.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Revisão V2 — descarte consciente e novo critério visual
 
 **Critério permanente de direção visual confirmado pela Pri:** não utilizar rótulo editorial de categoria no topo dos materiais (ex.: “Reciclagem”, “Saneamento”) quando a headline já comunica o tema. Preferir headline e apoio diretos, sem essa informação redundante.
