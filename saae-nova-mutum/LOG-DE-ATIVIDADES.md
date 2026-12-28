@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Revisão V2 — descarte consciente e novo critério visual
+
+**Critério permanente de direção visual confirmado pela Pri:** não utilizar rótulo editorial de categoria no topo dos materiais (ex.: “Reciclagem”, “Saneamento”) quando a headline já comunica o tema. Preferir headline e apoio diretos, sem essa informação redundante.
+
+**Feedback e revisão:** V1 bonita, mas mostrava a ponta da triagem em vez do cidadão que separa em casa. V2 1080 × 1350 retrata, em fotografia conceitual vista de cima, duas pessoas separando garrafas, latas e caixas de presentes após a comemoração, com pequenos elementos festivos. Retirado o rótulo superior; manchete, apoio, marca oficial branca à direita e site à esquerda foram preservados. PNG e SVG editável concluídos, prévia V2 enviada à Pri para validar. Sem Trello, agendamento ou publicação.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Descarte consciente com foco na triagem do ReCiclo
 
 **Decisão:** Pri aprovou o conceito “Nem tudo que sobra da festa é lixo.” e direcionou a comunicação para valorizar o trabalho de triagem do ReCiclo e a separação prévia na origem. Seringas e perfurocortantes serão tema de peça própria.
