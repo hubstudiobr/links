@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Estático de descarte consciente (30/12, em criação)
+
+**Decisão:** Pri autorizou avançar com o tema descarte consciente e observou que a primeira proposta, “A festa passa. O lixo fica.”, se aproxima demais do post da louça pós-Natal. Reformular o enfoque para o potencial dos recicláveis, sem repetir a cena da ceia.
+
+**Proposta em validação:** “Nem tudo que sobra da festa é lixo.”, com orientação para separar recicláveis dos resíduos orgânicos. Composição fotográfica editorial, materiais limpos e separados, assinatura sem faixa branca; aguardar avaliação da Pri antes de finalizar. Nenhuma ação no Trello.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Planejamento editorial: fim de dezembro e ETE em janeiro
 
 **Direção da Pri:** priorizar conteúdos que possam ser aproveitados em 29 e 30/12; manter a ETE como pauta de início de janeiro de 2027, destacando a obra de grande porte ainda em andamento, os avanços do saneamento e os benefícios esperados para Nova Mutum. Antes da produção, validar dados oficiais da obra, investimentos, estágio e benefícios; não sugerir que a estação já opera.
