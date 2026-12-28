@@ -19,6 +19,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Refinamento de redação publicitária e do estático sobre consumo
+
+**Feedback da Pri:** aprovou o tema de metro cúbico, mas a V2 entrega a equivalência antes de despertar interesse. A headline deve instigar a leitura e a equivalência de 1 m³ = 1.000 litros deve complementar o conceito; a legenda contextualiza e ensina a acompanhar o consumo, sem repetir a arte. Não aprovada para Trello.
+
+**Referência incorporada:** Pri solicitou aproveitar seu repertório de redação no Claude. Localizada, lida e conferida no repositório Studio Virtually a skill [Redação Publicitária – Agência Tradicional](https://github.com/hubstudiobr/studio-ops/blob/main/skills/importadas/skills-validas/redacao-publicitaria/SKILL.md), além da skill de hooks como referência complementar. Aplicar com a identidade SAAE: conceito antes do dado, contraste concreto e próprio do tema, uma headline + apoio curto, legenda complementar, linguagem humana sem clichê, clickbait ou repetição. Informação de utilidade pública permanece clara, verificável e sem alarmismo.
+
+**Próximo passo:** validar a nova headline com Pri antes de alterar a composição e produzir a próxima peça.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Estático caixa-d’água aprovado e segunda arte em revisão
 
 **Decisão e entrega:** Pri aprovou a V2 de “Água limpa começa na caixa.”, reservando a publicação para janeiro de 2027. Arte final em 1080 × 1350 com a marca horizontal oficial, legenda e fonte anexada ao [Trello](https://trello.com/c/1EVdUNvW), na lista de revisão e aprovação. Anexo verificado; não publicar nem agendar até nova orientação.
