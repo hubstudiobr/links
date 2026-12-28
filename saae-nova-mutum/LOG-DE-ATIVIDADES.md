@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Planejamento editorial: fim de dezembro e ETE em janeiro
+
+**Direção da Pri:** priorizar conteúdos que possam ser aproveitados em 29 e 30/12; manter a ETE como pauta de início de janeiro de 2027, destacando a obra de grande porte ainda em andamento, os avanços do saneamento e os benefícios esperados para Nova Mutum. Antes da produção, validar dados oficiais da obra, investimentos, estágio e benefícios; não sugerir que a estação já opera.
+
+**Proposta para validação:** carrossel das cinco metas em 29/12 e pauta de descarte consciente pós-festas em 30/12. Caixa-d’água e metro cúbico podem compor janeiro. Aguardar definição das pautas e aprovação da Pri; nenhuma publicação, agendamento ou nova inclusão no Trello.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Pauta de chuva e esgoto adiada
 
 **Feedback:** Pri aprovou a qualidade estética da arte, mas orientou não abordar rede de esgoto ainda, pois a ETE está em construção. Reservar a V2 de chuva/esgoto para momento editorial oportuno, sem encaminhar nem publicar agora.
