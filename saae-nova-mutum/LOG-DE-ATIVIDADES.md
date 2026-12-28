@@ -19,6 +19,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Prévia de desempenho de dezembro e avaliação de reforço de mídia
+
+**Consulta Meta Business Suite, 13h24–13h26 MT:** conteúdo Facebook e Instagram, 01–28/12, comparado a 01–30/11. Facebook: 107.083 visualizações (+734,5%); 836 orgânicas e 106.181 de anúncios conforme detalhe Meta. Instagram: 79.324 visualizações na própria plataforma (+658,6%), 18.021 orgânicas, 61.303 de anúncios; 25,4 mil de alcance, 994 interações. Não somar as 782 visualizações de Facebook exibidas também no cartão agregado do Instagram. Total de visualizações das duas plataformas: 186.407, ante 23.289 em novembro (Facebook 12.832, Instagram 10.457); cerca de 8 vezes o mês anterior. Aproximadamente 90% do volume de dezembro vem de mídia paga (não equivale a alcance de pessoas únicas).
+
+**Anúncios verificados no Meta:** Chafariz ativo, 55.541 visualizações, R$136,06 gastos, R$20/dia; conta de água ativo, 44.748 visualizações, R$209,99 gastos, R$15/dia; Lista de Presentes concluído, 9.941 visualizações, R$40,00 gastos. Chafariz custo aproximado R$2,45 por mil visualizações, conta de água R$4,69, Lista R$4,02. Manter dados de mídia e orgânico separados no relatório.
+
+**Recomendação:** não aumentar investimento de forma reativa, pois o desempenho já supera amplamente novembro e as duas campanhas atuais seguem ativas com R$35/dia somados. Chafariz é a opção mais eficiente se Pri decidir reforçar, preservando o público local. Sem alteração de orçamento, anúncios ou configuração. Pri informada; aguardar eventual decisão.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### ReCiclo encaminhado para aprovação do cliente
 
 **Autorização:** Pri liberou o envio ao Trello do estático V2 aprovado internamente. Criado [cartão de revisão e aprovação do cliente](https://trello.com/c/60olWHdJ) no quadro SAAE Nova Mutum, com PNG V2 anexado e confirmado (1.765.848 bytes), capa, legenda sugerida e data de publicação sugerida de 30/12/2026, condicionada à aprovação. Comentário com Ildo e Ezaque marcados, verificado.
