@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Assinatura visual dos estáticos de água
+
+**Decisão:** Pri aprovou visualmente a V3 de metro cúbico, destacando a sofisticação da finalização sem faixa branca, com a marca horizontal branca à direita e o site à esquerda. Solicitou aplicar o mesmo acabamento à arte da caixa-d’água.
+
+**Entrega:** nova V3 da caixa-d’água em 1080 × 1350, preservando conceito, imagem e copy aprovados, com fundo azul integrado e marca oficial branca. Prévia entregue para confirmação. V2 já está no Trello; substituir a referência por V3 após validação, mantendo janeiro e sem publicar. Metro cúbico V3 aprovada internamente, aguardando autorização de envio ao Trello.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Revisão V3 do estático sobre o metro cúbico
 
 **Decisão:** Pri aprovou a abordagem criativa “Quanto de água cabe na sua conta?” com apoio “Cada 1 m³ representa 1.000 litros de água.” Solicitou retirar a faixa branca inferior; a assinatura da logomarca normalmente fica à direita, e o espaço pode ser complementado pelo site.
