@@ -19,6 +19,16 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Estático caixa-d’água aprovado e segunda arte em revisão
+
+**Decisão e entrega:** Pri aprovou a V2 de “Água limpa começa na caixa.”, reservando a publicação para janeiro de 2027. Arte final em 1080 × 1350 com a marca horizontal oficial, legenda e fonte anexada ao [Trello](https://trello.com/c/1EVdUNvW), na lista de revisão e aprovação. Anexo verificado; não publicar nem agendar até nova orientação.
+
+**Próxima arte:** “Na sua conta de água: 1 m³ = 1.000 litros.” V2 com fotografia conceitual do volume de água, tipografia hierarquizada e logo oficial; prévia entregue à Pri para revisão individual. Outros quatro temas seguem aguardando reformulação.
+
+---
+
+## 28 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Carrossel aprovado internamente e reformulação dos estáticos
 
 **Decisões:** Pri aprovou os sete slides do carrossel “5 metas para 2027 que não envolvem academia” e os seis temas dos estáticos, mas solicitou reformular o layout de todas as seis peças, incluindo a de agulhas. Produzir uma por vez, com validação conjunta, fotografia conceitual/imagens geradas quando pertinentes e composição editorial mais elaborada, mantendo o design system.
