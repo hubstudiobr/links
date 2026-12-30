@@ -19,6 +19,20 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ## 30 de dezembro de 2026 — ChatGPT (Gabs)
 
+### Vídeo sobre alteração do cronograma de coleta — preparação
+
+**Demanda:** editar vídeo gravado com Reves, complementar ao comunicado preventivo, com color básico conforme fluxo da Pri.
+
+**Decupagem:** captação de 23/12 localizada em `F:\SAAE 23-12`. Seleção inicial C2741 (gancho 2027), C2744 (a partir de 04/01, sem coleta orgânica aos sábados), C2745 (alternância semanal: segunda/quarta/sexta e terça/quinta), C2748 (consulta ao site). C2745 contém a fala, mas enquadra o chão; proposta de cobrir com motion de calendário, sem alterar o áudio original.
+
+**Color:** prévia comparativa dos LUTs originais Sony S-Log2→709 e LC-709TypeA a 40%, enviada para avaliação. Recomendado S-Log2→709 e leve elevação de sombras no segundo take. Brutos preservados.
+
+**Status:** aguardando validação do color e direção visual antes da exportação; não publicado.
+
+---
+
+## 30 de dezembro de 2026 — ChatGPT (Gabs)
+
 ### Comunicado sobre alterações na rotina de coleta de resíduos
 
 **Demanda:** Ildo solicitou no grupo Marketing SAAE um alerta sobre alterações na coleta de resíduos decorrentes dos feriados e da escala 5×2, diante das dúvidas da população.
