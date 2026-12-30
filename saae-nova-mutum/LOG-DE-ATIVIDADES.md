@@ -51,7 +51,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Encaminhamento (08h43 MT):** Pri autorizou expressamente o envio somente da versão story ao grupo Marketing SAAE, pelo WhatsApp de clientes. Imagem enviada, com Ildo marcado e legenda “segue o comunicado”. Confirmada como enviada. Ildo confirmou na conversa que a alteração da coleta entra em vigor em 04/01/2027, coerente com o vídeo em edição.
 
-**Status:** story encaminhado para avaliação do cliente; versão feed preservada. Nenhuma publicação realizada.
+**Publicação (30/12, 09h36 MT):** Pri autorizou a publicação imediata do story. Compartilhado no Instagram @saaenovamutum e no Facebook SAAE Nova Mutum via Meta Business Suite, com confirmação “Seu story foi publicado”. Somente story, sem impulsionamento; versão feed não publicada.
+
+**Status:** story publicado conforme autorização; feed preservado.
 
 ---
 
