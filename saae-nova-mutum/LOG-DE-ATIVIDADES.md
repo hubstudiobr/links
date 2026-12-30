@@ -31,7 +31,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Ajuste de redação (08h25 MT):** explicitar que a rotina “está passando por algumas alterações” e concluir com “Contamos com a compreensão e a colaboração de todos”.
 
-**Status:** texto revisado, em validação; nenhuma arte enviada ou publicação realizada.
+**Produção (30/12, manhã):** Pri aprovou o texto e autorizou a execução. Criadas versões story (1080 × 1920) e feed (1080 × 1350), usando Montserrat, azul e verde institucionais, logomarca horizontal oficial e margens de segurança. PNGs entregues à Pri para aprovação visual; SVGs editáveis preservados.
+
+**Status:** artes concluídas, aguardam aprovação visual e autorização de encaminhamento ao cliente. Nenhuma publicação realizada.
 
 ---
 
