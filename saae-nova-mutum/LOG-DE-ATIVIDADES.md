@@ -17,6 +17,20 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 30 de dezembro de 2026 - ChatGPT (Gabs)
+
+### Video sobre mudanca da coleta 2027 - aprovacao e agendamento
+
+**Entrega:** V2 final (22 s, vertical 9:16), sem trilha, com corte da rebarba final conforme orientacao da Pri; capa aprovada. Material encaminhado ao Marketing SAAE e aprovado por Ildo as 13h42 MT.
+
+**Agendamento:** Pri autorizou 01/01/2027 as 13h (America/Cuiaba). Meta Business Suite confirmou os dois reels no calendario, Instagram e Facebook do SAAE Nova Mutum, sem impulsionamento.
+
+**Legenda:** Coleta de lixo: o que muda em 2027? Assista ao video e entenda as mudancas. #SAAENovaMutum #NovaMutum #ColetaDeResiduos
+
+**Status:** programado; confirmar mapa atualizado no site oficial antes da publicacao. Acompanhar a veiculacao sem duplicar.
+
+---
+
 ## 30 de dezembro de 2026 — ChatGPT (Gabs)
 
 ### Vídeo sobre alteração do cronograma de coleta — preparação
