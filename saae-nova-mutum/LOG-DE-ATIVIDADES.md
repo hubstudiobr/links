@@ -33,7 +33,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Produção (30/12, manhã):** Pri aprovou o texto e autorizou a execução. Criadas versões story (1080 × 1920) e feed (1080 × 1350), usando Montserrat, azul e verde institucionais, logomarca horizontal oficial e margens de segurança. PNGs entregues à Pri para aprovação visual; SVGs editáveis preservados.
 
-**Status:** artes concluídas, aguardam aprovação visual e autorização de encaminhamento ao cliente. Nenhuma publicação realizada.
+**Encaminhamento (08h43 MT):** Pri autorizou expressamente o envio somente da versão story ao grupo Marketing SAAE, pelo WhatsApp de clientes. Imagem enviada, com Ildo marcado e legenda “segue o comunicado”. Confirmada como enviada. Ildo confirmou na conversa que a alteração da coleta entra em vigor em 04/01/2027, coerente com o vídeo em edição.
+
+**Status:** story encaminhado para avaliação do cliente; versão feed preservada. Nenhuma publicação realizada.
 
 ---
 
