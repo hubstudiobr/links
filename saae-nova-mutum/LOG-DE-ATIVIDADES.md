@@ -29,6 +29,8 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Ajuste estratégico (08h24 MT):** Pri definiu posicionamento preventivo e alinhado ao vídeo sobre a alteração do cronograma. Evitar “normalizar o serviço” ou linguagem que sugira crise oficialmente instalada. Explicar mudanças já ocorridas e futuras em razão dos feriados e da necessária adequação à escala 5×2, reforçando acompanhamento e compromisso com a população e a qualidade do serviço.
 
+**Ajuste de redação (08h25 MT):** explicitar que a rotina “está passando por algumas alterações” e concluir com “Contamos com a compreensão e a colaboração de todos”.
+
 **Status:** texto revisado, em validação; nenhuma arte enviada ou publicação realizada.
 
 ---
