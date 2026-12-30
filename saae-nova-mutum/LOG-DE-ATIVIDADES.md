@@ -27,6 +27,8 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Revisão de texto (08h22 MT):** Pri validou o título e direcionou o comunicado para a readequação da rotina, o acompanhamento da situação e o compromisso com a população e a qualidade dos serviços. Nova redação proposta à Pri, sem prazo de normalização não confirmado.
 
+**Ajuste estratégico (08h24 MT):** Pri definiu posicionamento preventivo e alinhado ao vídeo sobre a alteração do cronograma. Evitar “normalizar o serviço” ou linguagem que sugira crise oficialmente instalada. Explicar mudanças já ocorridas e futuras em razão dos feriados e da necessária adequação à escala 5×2, reforçando acompanhamento e compromisso com a população e a qualidade do serviço.
+
 **Status:** texto revisado, em validação; nenhuma arte enviada ou publicação realizada.
 
 ---
