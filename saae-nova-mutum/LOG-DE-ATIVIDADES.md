@@ -25,7 +25,9 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Direção proposta:** comunicado de utilidade pública, reconhecer a alteração da rotina e informar o acompanhamento para normalização do serviço, sem indicar prazo não confirmado. Título sugerido: “Alterações na rotina de coleta de resíduos”. Texto proposto e formatos story/feed encaminhados à Pri para validação.
 
-**Status:** proposta em revisão; nenhuma arte enviada ou publicação realizada.
+**Revisão de texto (08h22 MT):** Pri validou o título e direcionou o comunicado para a readequação da rotina, o acompanhamento da situação e o compromisso com a população e a qualidade dos serviços. Nova redação proposta à Pri, sem prazo de normalização não confirmado.
+
+**Status:** texto revisado, em validação; nenhuma arte enviada ou publicação realizada.
 
 ---
 
