@@ -27,6 +27,8 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 **Color:** prévia comparativa dos LUTs originais Sony S-Log2→709 e LC-709TypeA a 40%, enviada para avaliação. Recomendado S-Log2→709 e leve elevação de sombras no segundo take. Brutos preservados.
 
+**Ajuste de precisão:** preparada prévia de motion 9:16 com o padrão de alternância explicitamente ilustrativo e restrito a alguns bairros; sem datas na alternância, sem generalizar para toda a cidade. Mantida a data de 04/01 exclusivamente na informação sobre o fim da coleta orgânica aos sábados. Confirmar a atualização das rotas de bairro no site antes da publicação.
+
 **Status:** aguardando validação do color e direção visual antes da exportação; não publicado.
 
 ---
