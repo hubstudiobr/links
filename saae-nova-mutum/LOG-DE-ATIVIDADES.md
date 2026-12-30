@@ -17,6 +17,18 @@ Manter um histórico organizado de estratégias, conceitos, textos, roteiros, le
 
 ---
 
+## 30 de dezembro de 2026 — ChatGPT (Gabs)
+
+### Comunicado sobre alterações na rotina de coleta de resíduos
+
+**Demanda:** Ildo solicitou no grupo Marketing SAAE um alerta sobre alterações na coleta de resíduos decorrentes dos feriados e da escala 5×2, diante das dúvidas da população.
+
+**Direção proposta:** comunicado de utilidade pública, reconhecer a alteração da rotina e informar o acompanhamento para normalização do serviço, sem indicar prazo não confirmado. Título sugerido: “Alterações na rotina de coleta de resíduos”. Texto proposto e formatos story/feed encaminhados à Pri para validação.
+
+**Status:** proposta em revisão; nenhuma arte enviada ou publicação realizada.
+
+---
+
 ## 28 de dezembro de 2026 — ChatGPT (Gabs)
 
 ### Primeira rodada de triagem dos comentários nas redes sociais
