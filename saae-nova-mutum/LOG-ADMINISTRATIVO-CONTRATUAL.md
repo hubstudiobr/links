@@ -23,6 +23,14 @@ Este log **não** deve conter: textos de posts, roteiros, prompts de arte, ou de
 
 ---
 
+## 01/01/2027 — ChatGPT (Gabs) — Fechamento de dezembro/2026
+
+- Dados de 01 a 31/12 conferidos em Meta Business Suite, com exportações separadas de publicações Instagram/Facebook e Stories Instagram, e Ads Manager (três campanhas com veiculação no período). Confronto com Trello, registros de produção, TR, contrato, metodologia e relatório anterior.
+- Elaborada minuta de relatório HTML no padrão vigente, com PDF contínuo, diagnóstico, comparação entre meses e encaminhamentos para janeiro; encaminhada somente à Pri para revisão interna.
+- Status: pendente validação de atribuição das entregas de Stories, visitas e compensações. Nenhuma conclusão de quitação, publicação no portal, alteração de campanhas ou envio ao cliente nesta etapa.
+
+---
+
 ## 28/12/2026 — ChatGPT (Gabs) — Rotina mensal de relatórios
 
 - Pri solicitou que o relatório mensal passe a ser preparado automaticamente no início do mês, com diagnóstico e soluções para as dificuldades identificadas. Localizadas e estudadas as skills `relatorio-saae` (v2 vigente no próprio portal, v1 importada no studio-ops) e `relatorio-metricas`; prevalecem o processo v2 e as fontes atuais do projeto.
